@@ -1,0 +1,121 @@
+﻿ProductID,ProductName,Category,SubCategory,Brand,UnitCost,UnitPrice
+PROD0001,Vertex Smartphone 01,Electronics,Smartphone,TechPro,8914.69,11839.0
+PROD0002,UrbanNest Laptop 02,Electronics,Laptop,TechPro,19942.75,26749.0
+PROD0003,HomeCraft Headphones 03,Electronics,Headphones,BrightLine,40602.66,53924.0
+PROD0004,UrbanNest Monitor 04,Electronics,Monitor,TechPro,29863.37,40930.0
+PROD0005,UrbanNest Keyboard 05,Electronics,Keyboard,BrightLine,19369.88,29577.0
+PROD0006,Vertex Mouse 06,Electronics,Mouse,TechPro,16859.47,28309.0
+PROD0007,StyleHub Smartphone 07,Electronics,Smartphone,Aster,2416.61,4067.0
+PROD0008,Aster Laptop 08,Electronics,Laptop,HomeCraft,15927.99,23541.0
+PROD0009,Vertex Headphones 09,Electronics,Headphones,UrbanNest,4717.37,6428.0
+PROD0010,Nova Monitor 10,Electronics,Monitor,StyleHub,15046.6,22988.0
+PROD0011,Nova Keyboard 11,Electronics,Keyboard,BrightLine,8113.02,12545.0
+PROD0012,Vertex Mouse 12,Electronics,Mouse,TechPro,6379.05,10159.0
+PROD0013,HomeCraft Smartphone 13,Electronics,Smartphone,StyleHub,1567.52,2049.0
+PROD0014,Aster Laptop 14,Electronics,Laptop,UrbanNest,14665.05,25922.0
+PROD0015,Nova Headphones 15,Electronics,Headphones,HomeCraft,4663.64,6958.0
+PROD0016,BrightLine Monitor 16,Electronics,Monitor,BrightLine,8165.57,12053.0
+PROD0017,HomeCraft Keyboard 17,Electronics,Keyboard,StyleHub,12806.23,19778.0
+PROD0018,Vertex Mouse 18,Electronics,Mouse,TechPro,1185.94,1686.0
+PROD0019,BrightLine Smartphone 19,Electronics,Smartphone,BrightLine,21183.42,35293.0
+PROD0020,BrightLine Laptop 20,Electronics,Laptop,BrightLine,8067.12,10409.0
+PROD0021,StyleHub Headphones 21,Electronics,Headphones,UrbanNest,25482.34,43801.0
+PROD0022,HomeCraft Monitor 22,Electronics,Monitor,Nova,22026.7,36392.0
+PROD0023,UrbanNest Keyboard 23,Electronics,Keyboard,TechPro,16540.55,23876.0
+PROD0024,Nova Mouse 24,Electronics,Mouse,UrbanNest,13717.29,24940.0
+PROD0025,Nova Office Chair 01,Furniture,Office Chair,UrbanNest,5262.09,7000.0
+PROD0026,UrbanNest Desk 02,Furniture,Desk,HomeCraft,1912.69,3262.0
+PROD0027,HomeCraft Bookshelf 03,Furniture,Bookshelf,TechPro,1349.42,1972.0
+PROD0028,TechPro Sofa 04,Furniture,Sofa,HomeCraft,5512.18,10060.0
+PROD0029,StyleHub Dining Table 05,Furniture,Dining Table,BrightLine,749.96,1463.0
+PROD0030,StyleHub Office Chair 06,Furniture,Office Chair,BrightLine,19026.06,26405.0
+PROD0031,UrbanNest Desk 07,Furniture,Desk,TechPro,19043.33,28741.0
+PROD0032,Vertex Bookshelf 08,Furniture,Bookshelf,Nova,4402.79,8821.0
+PROD0033,BrightLine Sofa 09,Furniture,Sofa,Vertex,2529.22,5224.0
+PROD0034,StyleHub Dining Table 10,Furniture,Dining Table,StyleHub,10185.18,15961.0
+PROD0035,Vertex Office Chair 11,Furniture,Office Chair,Vertex,7031.14,9993.0
+PROD0036,Nova Desk 12,Furniture,Desk,HomeCraft,17163.81,24376.0
+PROD0037,StyleHub Bookshelf 13,Furniture,Bookshelf,BrightLine,15086.73,20231.0
+PROD0038,HomeCraft Sofa 14,Furniture,Sofa,Vertex,1355.59,2059.0
+PROD0039,HomeCraft Dining Table 15,Furniture,Dining Table,Nova,13851.78,23876.0
+PROD0040,Aster Office Chair 16,Furniture,Office Chair,BrightLine,6117.48,10682.0
+PROD0041,HomeCraft Desk 17,Furniture,Desk,StyleHub,5357.45,7775.0
+PROD0042,StyleHub Bookshelf 18,Furniture,Bookshelf,Aster,1327.94,2046.0
+PROD0043,TechPro Sofa 19,Furniture,Sofa,UrbanNest,5565.82,8635.0
+PROD0044,BrightLine Dining Table 20,Furniture,Dining Table,StyleHub,20114.38,28856.0
+PROD0045,HomeCraft Office Chair 21,Furniture,Office Chair,TechPro,16679.29,21658.0
+PROD0046,UrbanNest Desk 22,Furniture,Desk,UrbanNest,16581.83,26609.0
+PROD0047,BrightLine Bookshelf 23,Furniture,Bookshelf,UrbanNest,9871.63,16816.0
+PROD0048,BrightLine Sofa 24,Furniture,Sofa,HomeCraft,11986.1,23559.0
+PROD0049,HomeCraft Notebook 01,Office Supplies,Notebook,StyleHub,1000.67,1539.0
+PROD0050,UrbanNest Printer Paper 02,Office Supplies,Printer Paper,HomeCraft,517.39,676.0
+PROD0051,Nova Pen Set 03,Office Supplies,Pen Set,Aster,916.24,1280.0
+PROD0052,TechPro Stapler 04,Office Supplies,Stapler,Vertex,981.25,1745.0
+PROD0053,HomeCraft Desk Organizer 05,Office Supplies,Desk Organizer,Aster,879.06,1771.0
+PROD0054,Vertex Notebook 06,Office Supplies,Notebook,BrightLine,78.58,141.0
+PROD0055,Vertex Printer Paper 07,Office Supplies,Printer Paper,HomeCraft,981.38,1401.0
+PROD0056,Aster Pen Set 08,Office Supplies,Pen Set,BrightLine,1096.59,1560.0
+PROD0057,BrightLine Stapler 09,Office Supplies,Stapler,Vertex,229.89,373.0
+PROD0058,HomeCraft Desk Organizer 10,Office Supplies,Desk Organizer,Aster,85.56,134.0
+PROD0059,StyleHub Notebook 11,Office Supplies,Notebook,Vertex,596.7,1079.0
+PROD0060,Aster Printer Paper 12,Office Supplies,Printer Paper,HomeCraft,347.03,711.0
+PROD0061,UrbanNest Pen Set 13,Office Supplies,Pen Set,HomeCraft,582.95,933.0
+PROD0062,StyleHub Stapler 14,Office Supplies,Stapler,HomeCraft,532.55,959.0
+PROD0063,Nova Desk Organizer 15,Office Supplies,Desk Organizer,TechPro,796.0,1466.0
+PROD0064,Vertex Notebook 16,Office Supplies,Notebook,StyleHub,169.59,332.0
+PROD0065,StyleHub Printer Paper 17,Office Supplies,Printer Paper,TechPro,231.32,429.0
+PROD0066,Nova Pen Set 18,Office Supplies,Pen Set,TechPro,344.38,448.0
+PROD0067,UrbanNest Stapler 19,Office Supplies,Stapler,UrbanNest,598.22,773.0
+PROD0068,Aster Desk Organizer 20,Office Supplies,Desk Organizer,TechPro,356.57,689.0
+PROD0069,HomeCraft Notebook 21,Office Supplies,Notebook,TechPro,967.4,1607.0
+PROD0070,TechPro Printer Paper 22,Office Supplies,Printer Paper,TechPro,30.41,61.0
+PROD0071,BrightLine Pen Set 23,Office Supplies,Pen Set,Aster,968.71,1593.0
+PROD0072,TechPro Stapler 24,Office Supplies,Stapler,HomeCraft,691.57,1211.0
+PROD0073,Nova Mixer 01,Home & Kitchen,Mixer,TechPro,4374.14,5622.0
+PROD0074,TechPro Cookware Set 02,Home & Kitchen,Cookware Set,Vertex,6691.1,9145.0
+PROD0075,Vertex Water Bottle 03,Home & Kitchen,Water Bottle,Nova,5380.53,7646.0
+PROD0076,StyleHub Storage Box 04,Home & Kitchen,Storage Box,HomeCraft,7331.45,11750.0
+PROD0077,StyleHub Air Fryer 05,Home & Kitchen,Air Fryer,HomeCraft,5178.45,9263.0
+PROD0078,Vertex Mixer 06,Home & Kitchen,Mixer,UrbanNest,520.75,1078.0
+PROD0079,Aster Cookware Set 07,Home & Kitchen,Cookware Set,UrbanNest,3887.13,6927.0
+PROD0080,TechPro Water Bottle 08,Home & Kitchen,Water Bottle,Nova,6842.99,11773.0
+PROD0081,StyleHub Storage Box 09,Home & Kitchen,Storage Box,Vertex,4523.79,7075.0
+PROD0082,BrightLine Air Fryer 10,Home & Kitchen,Air Fryer,Nova,4875.01,7096.0
+PROD0083,Aster Mixer 11,Home & Kitchen,Mixer,HomeCraft,3740.53,4879.0
+PROD0084,Vertex Cookware Set 12,Home & Kitchen,Cookware Set,TechPro,6730.27,11702.0
+PROD0085,TechPro Water Bottle 13,Home & Kitchen,Water Bottle,BrightLine,2554.9,3759.0
+PROD0086,HomeCraft Storage Box 14,Home & Kitchen,Storage Box,Nova,309.41,453.0
+PROD0087,Nova Air Fryer 15,Home & Kitchen,Air Fryer,UrbanNest,5204.07,8579.0
+PROD0088,HomeCraft Mixer 16,Home & Kitchen,Mixer,StyleHub,3602.96,4898.0
+PROD0089,StyleHub Cookware Set 17,Home & Kitchen,Cookware Set,Nova,6075.12,9201.0
+PROD0090,BrightLine Water Bottle 18,Home & Kitchen,Water Bottle,Vertex,322.86,494.0
+PROD0091,BrightLine Storage Box 19,Home & Kitchen,Storage Box,Nova,5535.79,10291.0
+PROD0092,TechPro Air Fryer 20,Home & Kitchen,Air Fryer,Vertex,2811.95,4318.0
+PROD0093,StyleHub Mixer 21,Home & Kitchen,Mixer,TechPro,2746.95,5096.0
+PROD0094,Nova Cookware Set 22,Home & Kitchen,Cookware Set,StyleHub,1454.54,2260.0
+PROD0095,Aster Water Bottle 23,Home & Kitchen,Water Bottle,BrightLine,2262.9,4397.0
+PROD0096,Vertex Storage Box 24,Home & Kitchen,Storage Box,TechPro,3960.47,7102.0
+PROD0097,Aster T-Shirt 01,Fashion,T-Shirt,BrightLine,1345.28,2239.0
+PROD0098,UrbanNest Jeans 02,Fashion,Jeans,HomeCraft,1135.07,1675.0
+PROD0099,TechPro Sneakers 03,Fashion,Sneakers,UrbanNest,593.72,826.0
+PROD0100,Vertex Backpack 04,Fashion,Backpack,StyleHub,5520.45,7984.0
+PROD0101,Aster Watch 05,Fashion,Watch,BrightLine,6151.59,7941.0
+PROD0102,BrightLine T-Shirt 06,Fashion,T-Shirt,Nova,2464.24,5007.0
+PROD0103,Vertex Jeans 07,Fashion,Jeans,BrightLine,5974.6,8817.0
+PROD0104,BrightLine Sneakers 08,Fashion,Sneakers,StyleHub,582.11,847.0
+PROD0105,Nova Backpack 09,Fashion,Backpack,Nova,1324.87,2456.0
+PROD0106,StyleHub Watch 10,Fashion,Watch,Aster,3078.35,6018.0
+PROD0107,BrightLine T-Shirt 11,Fashion,T-Shirt,Aster,4051.1,7096.0
+PROD0108,HomeCraft Jeans 12,Fashion,Jeans,Vertex,2330.04,3521.0
+PROD0109,TechPro Sneakers 13,Fashion,Sneakers,BrightLine,5468.65,7451.0
+PROD0110,Aster Backpack 14,Fashion,Backpack,TechPro,4650.88,6406.0
+PROD0111,Nova Watch 15,Fashion,Watch,BrightLine,226.98,317.0
+PROD0112,UrbanNest T-Shirt 16,Fashion,T-Shirt,HomeCraft,3493.17,4746.0
+PROD0113,TechPro Jeans 17,Fashion,Jeans,BrightLine,2267.77,3014.0
+PROD0114,BrightLine Sneakers 18,Fashion,Sneakers,HomeCraft,5812.35,7984.0
+PROD0115,Aster Backpack 19,Fashion,Backpack,UrbanNest,918.33,1594.0
+PROD0116,HomeCraft Watch 20,Fashion,Watch,BrightLine,2494.46,3380.0
+PROD0117,StyleHub T-Shirt 21,Fashion,T-Shirt,Aster,5406.83,7647.0
+PROD0118,Nova Jeans 22,Fashion,Jeans,StyleHub,3935.03,5606.0
+PROD0119,Nova Sneakers 23,Fashion,Sneakers,Nova,5309.09,6988.0
+PROD0120,Vertex Backpack 24,Fashion,Backpack,Nova,829.05,1271.0
