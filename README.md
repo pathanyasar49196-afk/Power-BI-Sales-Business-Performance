@@ -38,16 +38,16 @@ The project includes the following datasets:
 ## Dashboard Preview
 
 ### Executive Overview
-![Executive Overview](Executive%20Overview.png)
+![Executive Overview](./Executive%20Overview.png)
 
 ### Customer Analysis
-![Customer Analysis](Customer%20Analysis.png)
+![Customer Analysis](./Customer%20Analysis.png)
 
 ### Product Analysis
-![Product Analysis](Product%20Analysis.png)
+![Product Analysis](./Product%20Analysis.png)
 
 ### Returns & Shipping
-![Returns and Shipping](Returns%20%26%20Shipping.png)
+![Returns and Shipping](./Returns%20%26%20Shipping.png)
 
 ## Project File
 The complete Power BI project file is available in this repository:
