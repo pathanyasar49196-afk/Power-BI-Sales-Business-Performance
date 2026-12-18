@@ -37,7 +37,7 @@ The project includes the following datasets:
 
 ## Dashboard Preview
 
-![Sales Dashboard](Dashboard-Screenshots/Sales-Dashboard.png)
+![Sales Dashboard](Sales-Dashboard.png)
 
 ## Project File
 The complete Power BI project file is available in this repository:
